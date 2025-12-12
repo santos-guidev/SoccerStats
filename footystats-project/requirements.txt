@@ -1,0 +1,10 @@
+pandas
+openpyxl
+sqlalchemy
+psycopg2-binary
+requests
+python-dotenv
+streamlit
+numpy
+scipy
+tqdm

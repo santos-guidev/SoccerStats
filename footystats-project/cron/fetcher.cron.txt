@@ -1,0 +1,3 @@
+# Executa o fetch_and_upsert.py todos os dias à meia-noite
+# Ajuste o caminho do Python e do script conforme sua instalação
+0 0 * * * /usr/bin/python3 /opt/footy/scripts/fetch_and_upsert.py >> /var/log/footy_fetch.log 2>&1

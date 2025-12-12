@@ -1,0 +1,8 @@
+[Unit]
+Description=FootyStats nightly fetch
+
+[Service]
+Type=oneshot
+User=ubuntu
+WorkingDirectory=/opt/footy
+ExecStart=/usr/bin/python3 /opt/footy/scripts/fetch_and_upsert.py
